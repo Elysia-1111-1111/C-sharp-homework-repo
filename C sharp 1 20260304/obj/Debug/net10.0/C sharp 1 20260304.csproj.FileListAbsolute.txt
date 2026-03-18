@@ -1,0 +1,14 @@
+C:\Users\whyul\Documents\code\C sharp 1 20260304\bin\Debug\net10.0\C sharp 1 20260304.exe
+C:\Users\whyul\Documents\code\C sharp 1 20260304\bin\Debug\net10.0\C sharp 1 20260304.deps.json
+C:\Users\whyul\Documents\code\C sharp 1 20260304\bin\Debug\net10.0\C sharp 1 20260304.runtimeconfig.json
+C:\Users\whyul\Documents\code\C sharp 1 20260304\bin\Debug\net10.0\C sharp 1 20260304.dll
+C:\Users\whyul\Documents\code\C sharp 1 20260304\bin\Debug\net10.0\C sharp 1 20260304.pdb
+C:\Users\whyul\Documents\code\C sharp 1 20260304\obj\Debug\net10.0\C sharp 1 20260304.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\whyul\Documents\code\C sharp 1 20260304\obj\Debug\net10.0\C sharp 1 20260304.AssemblyInfoInputs.cache
+C:\Users\whyul\Documents\code\C sharp 1 20260304\obj\Debug\net10.0\C sharp 1 20260304.AssemblyInfo.cs
+C:\Users\whyul\Documents\code\C sharp 1 20260304\obj\Debug\net10.0\C sharp 1 20260304.csproj.CoreCompileInputs.cache
+C:\Users\whyul\Documents\code\C sharp 1 20260304\obj\Debug\net10.0\C sharp 1 20260304.dll
+C:\Users\whyul\Documents\code\C sharp 1 20260304\obj\Debug\net10.0\refint\C sharp 1 20260304.dll
+C:\Users\whyul\Documents\code\C sharp 1 20260304\obj\Debug\net10.0\C sharp 1 20260304.pdb
+C:\Users\whyul\Documents\code\C sharp 1 20260304\obj\Debug\net10.0\C sharp 1 20260304.genruntimeconfig.cache
+C:\Users\whyul\Documents\code\C sharp 1 20260304\obj\Debug\net10.0\ref\C sharp 1 20260304.dll
